@@ -8,8 +8,11 @@ SECRET_KEY = os.environ.get(
     "django-insecure-development-only-change-before-deployment"
 )
 DEBUG = os.environ.get("DJANGO_DEBUG", "True").lower() == "true"
-ALLOWED_HOSTS = ["127.0.0.1", "localhost"] if DEBUG else []
-
+ALLOWED_HOSTS = [
+    "localhost",
+    "127.0.0.1",
+    "credencex-intelligent-credential.onrender.com",
+]
 INSTALLED_APPS = [
     "django.contrib.admin",
     "django.contrib.auth",
