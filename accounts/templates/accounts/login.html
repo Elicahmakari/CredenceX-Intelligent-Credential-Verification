@@ -1,0 +1,5 @@
+{% extends "accounts/base_auth.html" %}{% block title %}Login | CredenceX{% endblock %}{% block content %}
+<p class="sub">Sign in to your account</p>
+<form method="post">{% csrf_token %}{{ form.as_p }}<button type="submit">Login</button></form>
+<p class="sub">New to CredenceX? <a href="{% url 'register' %}">Create an account</a></p>
+{% endblock %}
